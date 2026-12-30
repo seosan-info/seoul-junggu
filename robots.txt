@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/seoul-junggu/sitemap.xml
+Sitemap: https://today-local.com/seoul-junggu/sitemap.xml
